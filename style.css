@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;      /* Elemente von oben nach unten */
+    align-items: center;
+    background-color: rgb(103, 94, 94);
+}
+
+/* --- Titelzeile über dem Canvas --- */
+.flex-container {
+    width: 900px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 15px;
+}
+h1 {    
+    margin-top: 10px;
+    font-size: 18px;
+    padding: 8px 15px;
+    text-align: center;
+    color: beige;
+    background-color: rgb(136, 135, 138);
+    border: 2px solid beige;
+    border-radius: 6px;}
+h2 {
+    margin-top: 10px;
+    font-size: 18px;
+    padding: 8px 15px;
+    text-align: center;
+    color: beige;
+    background-color: darkgreen;
+    border: 2px solid beige;
+    border-radius: 6px;
+}
+
+h2 img {
+    width: 16px;
+    margin-left: 10px;
+}
+
+/* --- Canvas mittig --- */
+canvas {
+    display: block;
+    margin-top: 18px;
+    border: 2px solid white;
+    background: black;
+}
+
+/* --- Gewinner / Score Anzeige unter dem Canvas --- */
+#winner {
+    margin-top: 10px;
+    font-size: 18px;
+    padding: 8px 15px;
+    text-align: center;
+    color: beige;
+    background-color: darkgreen;
+    border: 2px solid beige;
+    border-radius: 6px;
+    width: 290px;
+}
+
+/* --- Restart Button --- */
+#restartBtn {
+    margin-top: 10px;
+    font-size: 18px;
+    padding: 8px 15px;
+    text-align: center;
+    color: beige;
+    background-color: darkgreen;
+    border: 2px solid beige;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+

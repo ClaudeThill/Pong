@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pong</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <audio id="bgMusic" loop>
+        <source src="sounds/piano.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Titelleiste oben -->
+    <div class="flex-container">
+      <h2>Spieler 1</h2>
+      <img src="img/schläger.jpg" alt="" />
+      <h2>Spieler 2</h2>
+    </div>
+
+    <!-- Spielfeld -->
+    <canvas id="canvas" width="860" height="480"></canvas>
+
+    <!-- Score / Gewinner -->
+    <div id="winner">Sieg bei 11 Pkt. und 2 Pkt. Differenz</div>
+
+    <!-- Neustart -->
+    <button id="restartBtn">Neu starten</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
